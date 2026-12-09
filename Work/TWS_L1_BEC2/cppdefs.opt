@@ -96,7 +96,7 @@ c--# define DIAGNOSTICS
 
 
 
-#define BIOLOGY_BEC2
+c--#define BIOLOGY_BEC2
 
 #ifdef BIOLOGY_BEC2
 # define BIOLOGY
